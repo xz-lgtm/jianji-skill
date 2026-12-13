@@ -1,0 +1,6 @@
+{"name": "emph", "err": 0.10024, "noshadow_err": 0.19029, "spread": 5, "sigma": 4, "dx": 3, "dy": 4, "opacity": 0.779, "peak_dark_ring": 0.959}
+{"name": "chapter2", "err": 0.00223, "noshadow_err": 0.10633, "spread": 9, "sigma": 8, "dx": 10, "dy": 11, "opacity": 0.573, "peak_dark_ring": 0.632}
+{"name": "popword", "err": 0.00667, "noshadow_err": 0.14233, "spread": 7, "sigma": 6, "dx": 5, "dy": 5, "opacity": 0.832, "peak_dark_ring": 0.858}
+{"name": "number", "err": 0.08634, "noshadow_err": 0.14156, "spread": 2, "sigma": 4, "dx": 4, "dy": 5, "opacity": 0.967, "peak_dark_ring": 0.834}
+{"name": "typew", "err": 0.14012, "noshadow_err": 0.25602, "spread": 3, "sigma": 15, "dx": 4, "dy": 4, "opacity": 1.049, "peak_dark_ring": 0.944}
+{"name": "tag", "err": 0.0575, "noshadow_err": 0.13161, "spread": 1, "sigma": 15, "dx": 7, "dy": 0, "opacity": 0.754, "peak_dark_ring": 0.959}

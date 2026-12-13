@@ -1,0 +1,6 @@
+{"name": "title", "err": 0.05656, "noshadow_err": 0.24154, "spread": 7, "sigma": 6, "dx": 4, "dy": 4, "opacity": 0.806, "peak_dark_ring": 0.963}
+{"name": "sub", "err": 0.12168, "noshadow_err": 0.182, "spread": 3, "sigma": 2.5, "dx": 3, "dy": 4, "opacity": 0.859, "peak_dark_ring": 0.971}
+{"name": "cover_big", "err": 0.14334, "noshadow_err": 0.2508, "spread": 5, "sigma": 11, "dx": 14, "dy": 8, "opacity": 0.781, "peak_dark_ring": 0.928}
+{"name": "cover_lines", "err": 0.05908, "noshadow_err": 0.29094, "spread": 9, "sigma": 8, "dx": 4, "dy": 4, "opacity": 0.816, "peak_dark_ring": 0.963}
+{"name": "big_red", "err": 0.10597, "noshadow_err": 0.11571, "spread": 0, "sigma": 6, "dx": 14, "dy": 8, "opacity": 0.325, "peak_dark_ring": 0.861}
+{"name": "gold", "err": 0.06356, "noshadow_err": 0.26452, "spread": 9, "sigma": 8, "dx": 6, "dy": 8, "opacity": 0.806, "peak_dark_ring": 0.973}

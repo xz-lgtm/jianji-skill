@@ -1,0 +1,4 @@
+{"name": "typew", "err": 0.14005, "noshadow_err": 0.25602, "spread": 4, "sigma": 15, "dx": 4, "dy": 4, "opacity": 0.909, "peak_dark_ring": 0.944}
+{"name": "tag", "err": 0.0576, "noshadow_err": 0.13161, "spread": 0, "sigma": 15, "dx": 8, "dy": 0, "opacity": 0.796, "peak_dark_ring": 0.959}
+{"name": "chapter2", "err": 0.00226, "noshadow_err": 0.10633, "spread": 9, "sigma": 8, "dx": 10, "dy": 10, "opacity": 0.578, "peak_dark_ring": 0.632}
+{"name": "title", "err": 0.05713, "noshadow_err": 0.24154, "spread": 6, "sigma": 8, "dx": 4, "dy": 4, "opacity": 0.88, "peak_dark_ring": 0.963}

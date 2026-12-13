@@ -1,0 +1,1246 @@
+{
+ "reference": {
+  "file": "留学的本质并非是镀金_而是阶层重铸_留学韩老师_7634516608605621510.mp4",
+  "video": "1080x1920, 30fps, H.264, 60.83s, 1825 frames",
+  "audio": "AAC 44.1kHz stereo; integrated -9.0 LUFS, true peak +0.4 dBFS, LRA 2.2 LU"
+ },
+ "global_layers": {
+  "main_title": {
+   "text": [
+    "留学的本质|并非镀金",
+    "而是|阶层重铸"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#FDFA92"
+   ],
+   "visible": "A-roll only, whole video (hidden on every B-roll shot)",
+   "line1_glyph_box": [
+    130,
+    141,
+    958,
+    242
+   ],
+   "line2_glyph_box": [
+    265,
+    251,
+    813,
+    350
+   ],
+   "center_x": 540,
+   "glyph_h": 100,
+   "char_pitch": 92,
+   "shadow": "dark soft outer shadow, blur ~12px, offset ~4-6px down-right",
+   "font": "Aa研宋",
+   "in": "第一帧口播(0.10s)直接出现，无动画；全片不淡出(结尾画面淡黑时标题仍是满亮度)"
+  },
+  "subtitle": {
+   "color": "#FFFFFF",
+   "center": [
+    540,
+    1347
+   ],
+   "glyph_h": 62,
+   "char_pitch": 61,
+   "shadow": "soft dark drop shadow, no stroke",
+   "rules": "one line, no punctuation, 3-15 chars, hard in/out on speech; hidden while a big keyword pop is on screen",
+   "font": "Aa研宋，字距0",
+   "sync": "比语音词边界晚约1帧(中位 +0.03s)切换；断句按意群，不一定在停顿处"
+  },
+  "emphasis_double_line": {
+   "line1_color": "#FCCCD3",
+   "line1_center_y": 1312,
+   "line1_in": "淡入 8帧(0.27s)",
+   "line2_color": "#F17F84",
+   "line2_center_y": 1447,
+   "line2_glyph_h": 80,
+   "line2_in": "从右往左逐字出现，约1字/帧，8-10帧(0.27-0.33s)，末尾减速",
+   "paired_with": "fast punch-in zoom + whoosh SFX",
+   "font": "Aa研宋"
+  },
+  "question_sticker": {
+   "shape": "large '?' glyph",
+   "color": "#C0BF85 (pale yellow at ~60% opacity)",
+   "box": [
+    468,
+    1125,
+    630,
+    1492
+   ],
+   "layer": "below subtitle",
+   "in_out": "hard cut with the shot",
+   "paired_with": "stereo question music cue (~3.4s, 11.5kHz band-limited)",
+   "motion": "完全静止，无晃动/缩放；硬切进出",
+   "glyph": "粗黑体问号(与 源真黑体 Heavy / 思源黑体 Heavy 的 '?' IoU≈0.83，形状通用)，淡橄榄黄约60%不透明"
+  },
+  "broll_look": "椭圆暗角：半径45%内不变，四角亮度降到约57%；边缘模糊(底部1/6和四角最重，带放射拖影)；B-roll用原始运动",
+  "aroll_look": "natural warm grade, full range (black 0 / white 100), skin Lab≈(54-60,+15,+16), golden wall RGB≈(207,180,111), no heavy beauty filter",
+  "ending": "画面+字幕在最后7帧(60.60-60.83)线性淡黑；常驻标题不淡；声音直接断"
+ },
+ "shots": [
+  {
+   "id": "cover",
+   "t": [
+    0.0,
+    0.1
+   ],
+   "type": "cover frame (3 frames)",
+   "notes": "huge '留学本质' #FAD7C7 at y321-699, + '并非镀金/而是阶层重铸' white+#E6CA6A ~110px at y≈1180-1450; different A-roll frame (smiling)"
+  },
+  {
+   "id": "A1",
+   "t": [
+    0.1,
+    2.6
+   ],
+   "type": "A-roll",
+   "zoom": [
+    [
+     0.1,
+     1.0
+    ],
+    [
+     1.17,
+     1.0
+    ],
+    [
+     1.4,
+     1.16
+    ]
+   ],
+   "zoom_note": "fast punch-in 7 frames, anchor ≈ face"
+  },
+  {
+   "id": "A2",
+   "t": [
+    2.6,
+    5.23
+   ],
+   "type": "A-roll (jump cut, zoom keyframes continue)",
+   "zoom": [
+    [
+     2.6,
+     1.16
+    ],
+    [
+     3.3,
+     1.16
+    ],
+    [
+     5.17,
+     1.0
+    ]
+   ],
+   "zoom_note": "hold then slow pull-out 1.9s"
+  },
+  {
+   "id": "A3",
+   "t": [
+    5.23,
+    7.07
+   ],
+   "type": "A-roll (jump cut)",
+   "zoom": [
+    [
+     5.23,
+     1.087
+    ],
+    [
+     7.07,
+     1.087
+    ]
+   ],
+   "zoom_note": "static punch level"
+  },
+  {
+   "id": "B1",
+   "t": [
+    7.07,
+    9.1
+   ],
+   "type": "B-roll: university lecture hall",
+   "in": "directional blur-in ~4 frames",
+   "notes": "last ~0.4s frozen (clip too short)"
+  },
+  {
+   "id": "B2",
+   "t": [
+    8.93,
+    11.47
+   ],
+   "type": "B-roll: Cambridge/Oxford graduation gowns",
+   "in": "cross-dissolve 0.35s (8.93-9.27)"
+  },
+  {
+   "id": "A4",
+   "t": [
+    11.47,
+    12.37
+   ],
+   "type": "A-roll",
+   "zoom": [
+    [
+     11.47,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "A5",
+   "t": [
+    12.37,
+    15.63
+   ],
+   "type": "A-roll (jump cut)",
+   "zoom": [
+    [
+     12.43,
+     1.0
+    ],
+    [
+     15.57,
+     1.08
+    ]
+   ],
+   "zoom_note": "slow push-in ~2.6%/s linear"
+  },
+  {
+   "id": "B3",
+   "t": [
+    15.63,
+    17.2
+   ],
+   "type": "B-roll: Beijing CCTV tower dusk with traffic",
+   "in": "hard cut"
+  },
+  {
+   "id": "B4",
+   "t": [
+    17.0,
+    19.27
+   ],
+   "type": "B-roll: Shanghai Lujiazui skyline",
+   "in": "cross-dissolve 0.37s (17.00-17.37)"
+  },
+  {
+   "id": "A6",
+   "t": [
+    19.27,
+    22.93
+   ],
+   "type": "A-roll + ? sticker",
+   "zoom": [
+    [
+     19.27,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "A7",
+   "t": [
+    22.93,
+    26.7
+   ],
+   "type": "A-roll (jump cut)",
+   "zoom": [
+    [
+     22.93,
+     1.0
+    ],
+    [
+     25.17,
+     1.086
+    ],
+    [
+     26.7,
+     1.086
+    ]
+   ]
+  },
+  {
+   "id": "B5",
+   "t": [
+    26.7,
+    28.65
+   ],
+   "type": "B-roll: young woman on phone, night bokeh",
+   "in": "directional blur-in ~7 frames"
+  },
+  {
+   "id": "B6",
+   "t": [
+    28.45,
+    30.77
+   ],
+   "type": "B-roll: man in glasses at office meeting",
+   "in": "cross-dissolve 0.37s (28.43-28.80)"
+  },
+  {
+   "id": "A8",
+   "t": [
+    30.77,
+    34.47
+   ],
+   "type": "A-roll",
+   "zoom": [
+    [
+     30.77,
+     1.0
+    ],
+    [
+     32.6,
+     1.0
+    ],
+    [
+     32.83,
+     1.114
+    ],
+    [
+     34.47,
+     1.114
+    ]
+   ],
+   "zoom_note": "fast punch-in synced with red line"
+  },
+  {
+   "id": "A9",
+   "t": [
+    34.47,
+    36.27
+   ],
+   "type": "A-roll + ? sticker (zoom reset to 1.0)",
+   "zoom": [
+    [
+     34.47,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "A10",
+   "t": [
+    36.27,
+    39.2
+   ],
+   "type": "A-roll (jump cut)",
+   "zoom": [
+    [
+     36.27,
+     1.0
+    ]
+   ],
+   "notes": "last 9 frames frozen (38.90-39.20)"
+  },
+  {
+   "id": "B7",
+   "t": [
+    39.2,
+    42.1
+   ],
+   "type": "B-roll: Chinese high-school classroom studying",
+   "in": "vertical blur-in + bright flash ~6 frames"
+  },
+  {
+   "id": "B8",
+   "t": [
+    41.95,
+    44.53
+   ],
+   "type": "B-roll: hand writing close-up",
+   "in": "cross-dissolve 0.35s (41.90-42.23)"
+  },
+  {
+   "id": "A11",
+   "t": [
+    44.53,
+    47.53
+   ],
+   "type": "A-roll",
+   "zoom": [
+    [
+     44.53,
+     1.0
+    ]
+   ]
+  },
+  {
+   "id": "B9",
+   "t": [
+    47.53,
+    48.8
+   ],
+   "type": "B-roll: mother & daughter looking at phone at home",
+   "in": "hard cut"
+  },
+  {
+   "id": "B10",
+   "t": [
+    48.65,
+    50.47
+   ],
+   "type": "B-roll: China Southern airliner taking off",
+   "in": "cross-dissolve 0.37s (48.55-48.92)"
+  },
+  {
+   "id": "A12",
+   "t": [
+    50.47,
+    53.6
+   ],
+   "type": "A-roll",
+   "zoom": [
+    [
+     50.47,
+     1.0
+    ],
+    [
+     52.43,
+     1.0
+    ],
+    [
+     52.67,
+     1.083
+    ],
+    [
+     53.6,
+     1.083
+    ]
+   ]
+  },
+  {
+   "id": "A13",
+   "t": [
+    53.6,
+    60.83
+   ],
+   "type": "A-roll + ? sticker until 56.93",
+   "zoom": [
+    [
+     53.6,
+     1.0
+    ],
+    [
+     57.03,
+     1.0
+    ],
+    [
+     59.73,
+     1.064
+    ],
+    [
+     60.83,
+     1.064
+    ]
+   ],
+   "notes": "fade to black 60.63-60.83"
+  }
+ ],
+ "text_events": [
+  {
+   "t": [
+    0.2,
+    1.13
+   ],
+   "kind": "sub",
+   "text": "现在网上就在骂留学生"
+  },
+  {
+   "t": [
+    1.37,
+    2.6
+   ],
+   "kind": "big_keyword",
+   "text": "留学生",
+   "color": "#A90C1F",
+   "box": [
+    249,
+    1212,
+    836,
+    1466
+   ],
+   "in": "从右侧快速滑入+水平动感模糊，3帧(1.33-1.43)，起点偏右约60px",
+   "out": "随2.60切镜硬切消失"
+  },
+  {
+   "t": [
+    1.77,
+    2.6
+   ],
+   "kind": "tag",
+   "text": "不值钱了",
+   "style": "white rounded rect (~#F5F5F5) + red text #A90C1F ~56px",
+   "box": [
+    410,
+    1278,
+    670,
+    1388
+   ],
+   "in": "1.80起淡入+下滑约38px，6帧(1.80-1.97)缓出",
+   "font": "得意黑 Smiley Sans Oblique"
+  },
+  {
+   "t": [
+    2.63,
+    3.83
+   ],
+   "kind": "sub",
+   "text": "其实在中国"
+  },
+  {
+   "t": [
+    3.83,
+    5.23
+   ],
+   "kind": "sub",
+   "text": "骂留学生最凶的这批人"
+  },
+  {
+   "t": [
+    5.23,
+    5.83
+   ],
+   "kind": "sub",
+   "text": "往往啊"
+  },
+  {
+   "t": [
+    5.87,
+    7.07
+   ],
+   "kind": "big_keyword",
+   "text": "是离留学",
+   "color": "#F4C122 (gold, darker #AF962F edge)",
+   "style": "italic ~12°, heavy shadow",
+   "box": [
+    193,
+    1240,
+    870,
+    1440
+   ],
+   "in": "5.83-6.30 竖向滚动(上下有残影副本)+亮度淡入(平均亮度184→241)，约0.45s",
+   "then": "6.50 一帧内压暗到约35-40%不透明(不是渐变)"
+  },
+  {
+   "t": [
+    6.53,
+    7.07
+   ],
+   "kind": "tag",
+   "text": "最远的人",
+   "style": "white rect + dark red text #9E0F26",
+   "box": [
+    415,
+    1286,
+    664,
+    1391
+   ],
+   "in": "6.53 一帧淡入+4帧轻微放大(约3%)",
+   "font": "得意黑 Smiley Sans Oblique"
+  },
+  {
+   "t": [
+    7.07,
+    11.47
+   ],
+   "kind": "typewriter_quote",
+   "lines": [
+    "留学从来不是|教育选择",
+    "本质上其实就是|家庭阶层的分水岭"
+   ],
+   "colors": [
+    "#FFFFFF",
+    "#F1AA12"
+   ],
+   "centers_y": [
+    1249,
+    1355
+   ],
+   "glyph_h": 68,
+   "speed": "行1 10字 7.07-7.63，行2 15字 7.67-8.33，约20字/秒，每帧1-2字、中间有停顿",
+   "decor": "big light-gray italic quote marks top-left (~120,1100) and bottom-right (~920,1580)",
+   "font": "得意黑 Smiley Sans Oblique，字距略加",
+   "cursor": "白色实心方块跟在末字后，8.33-8.50 停在行尾后消失，不闪烁",
+   "quote_marks": "随镜头7.07硬切出现，静止，11.47随切镜消失",
+   "per_char_appear": {
+    "line1": {
+     "留": 7.07,
+     "学": 7.17,
+     "从": 7.23,
+     "来": 7.37,
+     "不": 7.4,
+     "是": 7.43,
+     "教": 7.43,
+     "育": 7.6,
+     "选": 7.6,
+     "择": 7.63
+    },
+    "line2": {
+     "本": 7.7,
+     "质": 7.7,
+     "上": 7.7,
+     "其": 7.73,
+     "实": 7.8,
+     "就": 7.83,
+     "是": 8.0,
+     "家": 8.03,
+     "庭": 8.07,
+     "阶": 8.07,
+     "层": 8.23,
+     "的": 8.23,
+     "分": 8.27,
+     "水": 8.3,
+     "岭": 8.33
+    }
+   },
+   "per_char_note": "出字不匀速：成组出现、中间停 0.1-0.17s（7.43→7.60、8.07→8.23）；行1第一个字随转场第一帧出现。逐帧测得(字格掩膜与最终画面重合>60%)",
+   "quote_marks_font": "得意黑 Smiley Sans Oblique 的直引号 \" (两根平行斜杠)，浅灰约#C8C8C8 + 深色投影"
+  },
+  {
+   "t": [
+    11.5,
+    12.37
+   ],
+   "kind": "sub",
+   "text": "很扎心哈"
+  },
+  {
+   "t": [
+    12.43,
+    13.77
+   ],
+   "kind": "sub",
+   "text": "就你知道全国"
+  },
+  {
+   "t": [
+    13.77,
+    15.63
+   ],
+   "kind": "sub",
+   "text": "能够出国的人占多少吗"
+  },
+  {
+   "t": [
+    15.7,
+    16.43
+   ],
+   "kind": "sub",
+   "text": "就在北京上海"
+  },
+  {
+   "t": [
+    16.43,
+    18.13
+   ],
+   "kind": "sub",
+   "text": "能让孩子出国留学的家庭"
+  },
+  {
+   "t": [
+    18.13,
+    19.27
+   ],
+   "kind": "sub",
+   "text": "我跟你说"
+  },
+  {
+   "t": [
+    18.5,
+    19.27
+   ],
+   "kind": "number_pop",
+   "text": "20%都不到",
+   "color": "#F3AB93",
+   "box": [
+    306,
+    1128,
+    847,
+    1262
+   ],
+   "in": "从上方约90px处下落到位+淡入，约9帧(18.57-18.87)缓出",
+   "font": "Aa研宋"
+  },
+  {
+   "t": [
+    19.27,
+    21.03
+   ],
+   "kind": "sub",
+   "text": "那现在网上为什么还有那么多人",
+   "with": "question_sticker 19.27-22.93"
+  },
+  {
+   "t": [
+    21.03,
+    22.93
+   ],
+   "kind": "sub",
+   "text": "动不动就骂留学生太水啊"
+  },
+  {
+   "t": [
+    23.0,
+    24.27
+   ],
+   "kind": "sub",
+   "text": "因为互联网最大本事"
+  },
+  {
+   "t": [
+    24.27,
+    25.1
+   ],
+   "kind": "sub",
+   "text": "就是让你瞧不上"
+  },
+  {
+   "t": [
+    25.1,
+    26.7
+   ],
+   "kind": "sub",
+   "text": "你本来够不着的生活呀"
+  },
+  {
+   "t": [
+    26.73,
+    27.93
+   ],
+   "kind": "sub",
+   "text": "一个月薪3000的人"
+  },
+  {
+   "t": [
+    27.93,
+    29.57
+   ],
+   "kind": "sub",
+   "text": "也敢看不起一个毕业回来"
+  },
+  {
+   "t": [
+    29.57,
+    30.77
+   ],
+   "kind": "sub",
+   "text": "年薪几十万的留学生"
+  },
+  {
+   "t": [
+    31.0,
+    34.47
+   ],
+   "kind": "emphasis_line1",
+   "text": "他们就用什么够不着就看扁"
+  },
+  {
+   "t": [
+    32.63,
+    34.47
+   ],
+   "kind": "emphasis_line2",
+   "text": "来刷他们的虚拟存在感"
+  },
+  {
+   "t": [
+    34.53,
+    36.27
+   ],
+   "kind": "sub",
+   "text": "那要是普通家庭的孩子怎么办",
+   "with": "question_sticker 34.47-36.27"
+  },
+  {
+   "t": [
+    36.27,
+    37.73
+   ],
+   "kind": "sub",
+   "text": "那如果呢我们就出生在"
+  },
+  {
+   "t": [
+    37.73,
+    39.2
+   ],
+   "kind": "sub",
+   "text": "这种比较普通的家庭里"
+  },
+  {
+   "t": [
+    39.2,
+    40.0
+   ],
+   "kind": "sub",
+   "text": "咱别多想"
+  },
+  {
+   "t": [
+    39.27,
+    44.4
+   ],
+   "kind": "chapter_title",
+   "text": "普通家庭",
+   "color": "#FFFFFF",
+   "box": [
+    99,
+    114,
+    979,
+    383
+   ],
+   "in": "带遮罩向上滑入(遮罩下沿约y=645)，上移约300px，10帧强缓出，39.6定在y=114",
+   "out": "44.07-44.27淡出约6-7帧"
+  },
+  {
+   "t": [
+    40.0,
+    42.07
+   ],
+   "kind": "sub",
+   "text": "踏踏实实的就走高考这条路"
+  },
+  {
+   "t": [
+    42.1,
+    42.97
+   ],
+   "kind": "sub",
+   "text": "高考虽然很辛苦"
+  },
+  {
+   "t": [
+    42.97,
+    44.53
+   ],
+   "kind": "sub",
+   "text": "但它一定是最稳最公平的"
+  },
+  {
+   "t": [
+    43.3,
+    44.53
+   ],
+   "kind": "word_pop",
+   "text": "最稳",
+   "color": "#FDFC92",
+   "box": [
+    167,
+    1065,
+    361,
+    1187
+   ],
+   "in": "3帧从约30%缩放弹到100%(43.30-43.37)，43.43再微大1%后定住"
+  },
+  {
+   "t": [
+    44.03,
+    44.53
+   ],
+   "kind": "word_pop",
+   "text": "最公平",
+   "color": "#FDFC92",
+   "box": [
+    600,
+    1065,
+    881,
+    1192
+   ],
+   "in": "44.03先出'最''平'两字，44.10出'公'，44.13到最终大小(逐字弹出)"
+  },
+  {
+   "t": [
+    44.6,
+    45.53
+   ],
+   "kind": "sub",
+   "text": "那如果恰好"
+  },
+  {
+   "t": [
+    45.53,
+    47.53
+   ],
+   "kind": "sub",
+   "text": "我们是在这0.7%的家庭里"
+  },
+  {
+   "t": [
+    47.6,
+    50.47
+   ],
+   "kind": "chapter_title",
+   "text": "留学家庭",
+   "color": "#FFFFFF",
+   "box": [
+    113,
+    114,
+    979,
+    385
+   ],
+   "in": "带遮罩向上滑入(遮罩下沿y≈645)：顶边 435→347→277→222→181→151→132→120→114，9帧指数缓出",
+   "out": "随50.47切镜消失"
+  },
+  {
+   "t": [
+    47.63,
+    48.63
+   ],
+   "kind": "sub",
+   "text": "当然我们很幸运"
+  },
+  {
+   "t": [
+    48.7,
+    50.47
+   ],
+   "kind": "sub",
+   "text": "家长用资源给我们选择了一条捷径"
+  },
+  {
+   "t": [
+    50.7,
+    53.6
+   ],
+   "kind": "emphasis_line1",
+   "text": "这条路走的好事半功倍"
+  },
+  {
+   "t": [
+    52.37,
+    53.6
+   ],
+   "kind": "emphasis_line2",
+   "text": "走的不好事倍功半"
+  },
+  {
+   "t": [
+    53.6,
+    54.43
+   ],
+   "kind": "sub",
+   "text": "那留学生",
+   "with": "question_sticker 53.60-56.93"
+  },
+  {
+   "t": [
+    54.43,
+    55.9
+   ],
+   "kind": "sub",
+   "text": "是不是就比普通的家庭的孩子"
+  },
+  {
+   "t": [
+    55.9,
+    56.93
+   ],
+   "kind": "sub",
+   "text": "更容易成功一些呢"
+  },
+  {
+   "t": [
+    56.93,
+    58.0
+   ],
+   "kind": "sub",
+   "text": "我觉得龟兔赛跑吧"
+  },
+  {
+   "t": [
+    58.0,
+    59.8
+   ],
+   "kind": "sub",
+   "text": "就是谁走到最后谁会赢"
+  },
+  {
+   "t": [
+    59.8,
+    60.73
+   ],
+   "kind": "sub",
+   "text": "还真的说不定"
+  }
+ ],
+ "audio_events": [
+  {
+   "t": [
+    5.85,
+    6.37
+   ],
+   "kind": "SFX tick-roll",
+   "confidence": "high",
+   "notes": "9-10 broadband clicks ~65ms apart, synced to '是离留学' roll"
+  },
+  {
+   "t": [
+    18.52,
+    18.94
+   ],
+   "kind": "SFX pop (stereo)",
+   "confidence": "high",
+   "with": "20%都不到"
+  },
+  {
+   "t": [
+    43.24,
+    43.54
+   ],
+   "kind": "SFX pop/hit (two transients)",
+   "confidence": "high",
+   "with": "最稳"
+  },
+  {
+   "t": [
+    44.11,
+    44.4
+   ],
+   "kind": "SFX pop/hit (two transients)",
+   "confidence": "high",
+   "with": "最公平"
+  },
+  {
+   "t": [
+    32.62,
+    32.85
+   ],
+   "kind": "SFX whoosh/swish",
+   "confidence": "medium",
+   "with": "punch-in + red line"
+  },
+  {
+   "t": [
+    52.37,
+    52.65
+   ],
+   "kind": "SFX whoosh/swish",
+   "confidence": "medium",
+   "with": "punch-in + red line"
+  },
+  {
+   "t": [
+    7.1,
+    7.25
+   ],
+   "kind": "SFX whoosh",
+   "confidence": "medium",
+   "with": "blur transition"
+  },
+  {
+   "t": [
+    39.2,
+    39.35
+   ],
+   "kind": "SFX whoosh",
+   "confidence": "medium",
+   "with": "blur transition + 普通家庭"
+  },
+  {
+   "t": [
+    47.55,
+    47.8
+   ],
+   "kind": "SFX whoosh",
+   "confidence": "medium",
+   "with": "留学家庭 slide-up"
+  },
+  {
+   "t": [
+    0.1,
+    60.83
+   ],
+   "kind": "BGM bed",
+   "notes": "soft, continuous, chroma fits F major / D minor, ~19-20 dB under voice (bed alone ≈ -30 dBFS RMS), no fade at end"
+  }
+ ],
+ "voice": {
+  "speech_active": "92% of time",
+  "max_pause": "0.19s (all breaths/pauses cut)",
+  "rate": "≈6.3 chars/s",
+  "processing": "heavy compression/limiting to -9 LUFS",
+  "eq": "女声，150-500Hz 比1kHz 高6-10dB，2kHz -15dB，3kHz -21dB(偏暖偏闷、没提临场感)；100Hz以下衰减(低切约100-120Hz)",
+  "dynamics": "100ms RMS 说话时 p10 -18 / p50 -12 / p90 -8.6 dBFS(重压缩)，采样峰值0dBFS",
+  "bgm_ducking": "停顿里底乐稳定在-27~-30dB；停顿都≤0.19s，看不出有没有闪避"
+ },
+ "rhythm": {
+  "shots": "13 A-roll + 10 B-roll = 23 shots, avg 2.6s",
+  "broll_share": "33% (20.4s), always in pairs joined by 0.35s dissolve",
+  "visual_change_every": "≈1.6s on average, never >3.7s"
+ },
+ "fonts": {
+  "AaYanSong": {
+   "name": "Aa研宋 (AaYS Regular)",
+   "used_for": [
+    "常驻标题",
+    "字幕",
+    "金句双行(粉/红)",
+    "数字花字 20%都不到",
+    "最稳/最公平(推测同款)"
+   ],
+   "evidence": "逐字 IoU 标题0.87/0.85 字幕0.87/0.88 红字0.84 数字0.87；第二名只有0.69",
+   "mac_path": "~/Movies/JianyingPro/User Data/Cache/effect/7130644288047682085/06458c13377d445fe3368cd2c786c7a5/Aa研宋.ttf",
+   "layout": "字幕/红字行：字距0、原始宽高比；标题两段文本(白段+黄段)中间有空隙"
+  },
+  "SmileySans": {
+   "name": "得意黑 Smiley Sans Oblique",
+   "used_for": [
+    "打字机金句",
+    "白底标签 不值钱了/最远的人"
+   ],
+   "evidence": "逐字 IoU 0.85/0.87，第二名0.74",
+   "mac_path": "~/Movies/JianyingPro/User Data/Cache/AITextTemplate/Resource/7470405962778514765/SmileySans-Oblique.ttf"
+  },
+  "FZFengYaSong": {
+   "name": "方正风雅宋 Bold (剪映字库名「风雅宋」)",
+   "used_for": [
+    "大字 留学生",
+    "章节大字 普通家庭/留学家庭",
+    "封面 留学本质(推测)",
+    "金色斜体 是离留学(推测，加斜体)"
+   ],
+   "evidence": "逐字 IoU：普通家庭 0.84(通 0.92)，留学生 0.77；叠图字形完全重合，差异只在参考片抠图丢掉的细衬线三角",
+   "mac_path": "~/Movies/JianyingPro/User Data/Cache/effect/7208056673317950011/c4624c3d535a1801e0992ccb25de6ac4/FZFengYSJW-B.TTF"
+  },
+  "ruled_out": "华光大标宋0.62、汉仪玄宋0.74、星汉宋0.68、永胜粗宋0.65、思源宋体Heavy0.72 等都不是"
+ },
+ "motion_curves": {
+  "punch_in": "线性(非缓动)，7帧：1.17-1.40 每帧+0.023→1.16；32.60-32.83 每帧+0.0164→1.114；52.43-52.67 每帧+0.0119→1.083",
+  "slow_push": "线性：12.43→15.57 1.00→1.078(≈0.025/s)；22.93→25.17 1.00→1.086(≈0.038/s)；57.03→59.73 1.00→1.064(≈0.024/s)",
+  "pull_out": "线性：3.30→5.17 1.16→1.00(每帧-0.0027)",
+  "dissolves": "线性叠化：8.87-9.30(13帧) 16.97-17.40(13帧) 28.40-28.87(14帧) 41.87-42.23(11帧) 48.50-48.80(9帧)，平均约0.4s",
+  "blur_in": {
+   "7.07": "3帧重度竖向动感模糊+明暗闪(亮度44→179→97)，7.17清晰",
+   "26.70": "竖向动感模糊，8帧逐渐变清(26.70-26.97)",
+   "39.20": "闪白(平均亮度111→215)后12帧线性回落到正常(≈0.4s)，叠竖向模糊"
+  }
+ },
+ "audio_reference_clips": "~/Desktop/留学口播复刻/音效参考/ — 从参考片截出的片段(侧声道提取可去掉大部分人声)，选音时对照用，不能直接用进成片",
+ "sfx_source_search": {
+  "scanned": "用户电脑 7231 个音频(剪映缓存 music 197 个、工程 42 个、Eagle 音效库 6665 个、桌面音效包等)，用指纹(谱峰哈希)对整条参考音轨比对",
+  "result": "没有一个和参考片里的音效/疑问音乐/BGM 一致(最高分 10-11，噪声水平；正样本截段能到 59-231)。原素材不在本机，多半来自剪映在线音效库",
+  "next": "用户在剪映音效库下载候选后，用 ~/fm/after_check.py 找出新文件再跑指纹比对"
+ },
+ "interviewer_questions": {
+  "what": "三个问号段不是音效，是镜头外采访者的提问声(画面里女嘉宾嘴部几乎不动：嘴部运动中位2.2，答话时6-7)",
+  "segments": [
+   [
+    19.27,
+    22.93
+   ],
+   [
+    34.47,
+    36.27
+   ],
+   [
+    53.6,
+    56.93
+   ]
+  ],
+  "sound": "和主讲人不是同一个收音：比主讲人低约3.5dB；1.5-11kHz 比领夹麦亮10-24dB，约12.5kHz以上被截；立体声+房间混响(RT60约0.5-0.7s，左右相关0.91-0.93)，像相机/环境麦收的音",
+  "replicate": "换人复刻时需要另一个人在镜头外念这三句提问，用相机机头麦或离远一点的麦录；或给干声加小房间混响+提亮高频+轻微立体声扩展"
+ },
+ "sfx_final": {
+  "source": "MDX-Net(Kim_Vocal_2) 分离人声→剩余轨再做谐波/打击分离，逐个截出；本机7231个音频指纹比对都没有原文件",
+  "files": "~/Desktop/留学口播复刻/分离音轨/音效干声/",
+  "list": [
+   {
+    "t": [
+     1.65,
+     2.45
+    ],
+    "name": "噪声涌起(类whoosh)",
+    "with": "留学生/不值钱了",
+    "peak_dBFS": -24
+   },
+   {
+    "t": [
+     5.75,
+     6.35
+    ],
+    "name": "滚动咔哒×10(间隔约65ms)",
+    "with": "是离留学滚动入场",
+    "peak_dBFS": -24
+   },
+   {
+    "t": [
+     6.53,
+     6.75
+    ],
+    "name": "重击(低频咚+宽频)",
+    "with": "最远的人标签",
+    "peak_dBFS": -14.5
+   },
+   {
+    "t": [
+     18.47,
+     18.95
+    ],
+    "name": "叮(约3.8kHz音调+点击)",
+    "with": "20%都不到",
+    "peak_dBFS": -22
+   },
+   {
+    "t": [
+     32.6,
+     32.95
+    ],
+    "name": "唰(空气感高频涌起)",
+    "with": "红字金句1+快推",
+    "peak_dBFS": -27
+   },
+   {
+    "t": [
+     43.22,
+     43.6
+    ],
+    "name": "快门三连(咔-咔-嚓)",
+    "with": "最稳",
+    "peak_dBFS": -4.7
+   },
+   {
+    "t": [
+     44.08,
+     44.45
+    ],
+    "name": "快门三连",
+    "with": "最公平",
+    "peak_dBFS": -4.3
+   },
+   {
+    "t": [
+     52.32,
+     52.55
+    ],
+    "name": "重击+唰",
+    "with": "红字金句2+快推",
+    "peak_dBFS": -7.6
+   },
+   {
+    "t": [
+     39.18,
+     39.35
+    ],
+    "name": "轻唰(很弱，存疑)",
+    "with": "普通家庭闪白"
+   },
+   {
+    "t": [
+     47.55,
+     47.68
+    ],
+    "name": "轻点(很弱，存疑)",
+    "with": "留学家庭上滑"
+   }
+  ],
+  "no_sfx": "7.07/26.70 模糊转场、所有叠化、切镜都没有音效"
+ },
+ "bgm": {
+  "stem": "~/Desktop/留学口播复刻/分离音轨/BGM_去音效.wav",
+  "key": "G小调(或降B大调)",
+  "tempo": "约63 BPM(拍长0.95s)",
+  "chords_feel": "Gm-F-B♭-Cm/E♭ 循环，抒情铺底",
+  "level": "约-32dBFS，比人声低约20dB，全程不变、结尾硬切",
+  "note": "提取版只用于对照选曲"
+ }
+}

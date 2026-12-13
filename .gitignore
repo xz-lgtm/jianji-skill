@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+work/
+# 完整模型超过 GitHub 100MB 限制，首次运行时会由分片自动合成
+工具包/models/sensevoice_model.int8.onnx
